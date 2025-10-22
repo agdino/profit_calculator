@@ -1,0 +1,5 @@
+{
+  "name": "KOL Profit Sharing Calculator",
+  "description": "A web application to calculate and compare different profit-sharing scenarios for KOL collaborations. Users can either paste pre-formatted text or manually input parameters to see a detailed breakdown of potential earnings.",
+  "requestFramePermissions": []
+}
